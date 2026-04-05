@@ -1,0 +1,164 @@
+{
+  "pujas": [
+    {
+      "id": "ganesh_puja",
+      "title": "Ganesh Puja",
+      "description": "Traditional Ganesh worship for removing obstacles",
+      "deity": "Lord Ganesh",
+      "duration": "60 min",
+      "category": "popular"
+    },
+    {
+      "id": "satyanarayan_katha",
+      "title": "Satyanarayan Katha",
+      "description": "Story ritual dedicated to Lord Vishnu",
+      "deity": "Lord Vishnu",
+      "duration": "90 min",
+      "category": "popular"
+    },
+    {
+      "id": "lakshmi_puja",
+      "title": "Lakshmi Puja",
+      "description": "Goddess Lakshmi worship for prosperity",
+      "deity": "Goddess Lakshmi",
+      "duration": "60 min",
+      "category": "popular"
+    },
+    {
+      "id": "rudra_abhishek",
+      "title": "Rudra Abhishek",
+      "description": "Liquid offering ceremony to Lord Shiva",
+      "deity": "Lord Shiva",
+      "duration": "120 min",
+      "category": "specialized"
+    },
+    {
+      "id": "navagraha_puja",
+      "title": "Navagraha Puja",
+      "description": "Worship of nine planetary deities",
+      "deity": "Nine Planets",
+      "duration": "90 min",
+      "category": "specialized"
+    },
+    {
+      "id": "griha_pravesh",
+      "title": "Griha Pravesh",
+      "description": "Housewarming ceremony",
+      "deity": "Ganesh/Lakshmi",
+      "duration": "120 min",
+      "category": "ceremonial"
+    },
+    {
+      "id": "maha_mrityunjaya_japa",
+      "title": "Maha Mrityunjaya Japa",
+      "description": "Shiva mantra chanting for longevity",
+      "deity": "Lord Shiva",
+      "duration": "90 min",
+      "category": "specialized"
+    },
+    {
+      "id": "sunderkand_path",
+      "title": "Sunderkand Path",
+      "description": "Hanuman devotion reading from Ramayana",
+      "deity": "Lord Hanuman",
+      "duration": "120 min",
+      "category": "scriptural"
+    },
+    {
+      "id": "hanuman_chalisa",
+      "title": "Hanuman Chalisa Path",
+      "description": "40 verses praising Lord Hanuman",
+      "deity": "Lord Hanuman",
+      "duration": "45 min",
+      "category": "popular"
+    },
+    {
+      "id": "durga_puja",
+      "title": "Durga Puja",
+      "description": "Goddess Durga worship",
+      "deity": "Goddess Durga",
+      "duration": "90 min",
+      "category": "popular"
+    },
+    {
+      "id": "saraswati_puja",
+      "title": "Saraswati Puja",
+      "description": "Goddess of knowledge and arts",
+      "deity": "Goddess Saraswati",
+      "duration": "60 min",
+      "category": "educational"
+    },
+    {
+      "id": "kaal_sarp_dosh",
+      "title": "Kaal Sarp Dosh Nivaran",
+      "description": "Ritual to nullify snake dosha effects",
+      "deity": "Shiva/Rahu-Ketu",
+      "duration": "150 min",
+      "category": "specialized"
+    },
+    {
+      "id": "vastu_shanti",
+      "title": "Vastu Shanti",
+      "description": "Vastu purification ceremony",
+      "deity": "Vastu Purush",
+      "duration": "120 min",
+      "category": "ceremonial"
+    },
+    {
+      "id": "vivah_puja",
+      "title": "Vivah Puja (Wedding)",
+      "description": "Complete Hindu wedding ceremony",
+      "deity": "Agni (Sacred Fire)",
+      "duration": "180 min",
+      "category": "ceremonial"
+    },
+    {
+      "id": "mundan_ceremony",
+      "title": "Mundan Ceremony",
+      "description": "First head-shaving ritual",
+      "deity": "Various",
+      "duration": "60 min",
+      "category": "life_events"
+    },
+    {
+      "id": "namkaran_ceremony",
+      "title": "Namkaran Ceremony",
+      "description": "Name-giving ceremony for newborn",
+      "deity": "Various",
+      "duration": "45 min",
+      "category": "life_events"
+    },
+    {
+      "id": "annaprashan",
+      "title": "Annaprashan",
+      "description": "First rice-feeding ceremony",
+      "deity": "Various",
+      "duration": "45 min",
+      "category": "life_events"
+    },
+    {
+      "id": "mahamrityunjaya_havan",
+      "title": "Mahamrityunjaya Havan",
+      "description": "Fire ritual with Shiva mantra",
+      "deity": "Lord Shiva",
+      "duration": "120 min",
+      "category": "specialized"
+    },
+    {
+      "id": "rudrabhishek",
+      "title": "Rudrabhishek",
+      "description": "Comprehensive Shiva abhishek",
+      "deity": "Lord Shiva",
+      "duration": "90 min",
+      "category": "specialized"
+    },
+    {
+      "id": "bhoomi_pujan",
+      "title": "Bhoomi Pujan",
+      "description": "Earth worship before construction",
+      "deity": "Bhoomi Devi",
+      "duration": "90 min",
+      "category": "ceremonial"
+    }
+  ]
+}
