@@ -1,0 +1,147 @@
+.partnerRoot {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #FFFFFF;
+  color: #2D2420;
+  font-family: var(--font-sans);
+}
+
+.mainSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 4rem;
+  overflow: hidden;
+}
+
+.editorialHeader {
+  margin-bottom: 2rem;
+}
+
+.editorialTitle {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4A3728;
+  margin-bottom: 0.5rem;
+}
+
+.editorialSubtitle {
+  font-size: 1rem;
+  color: #7D6B5D;
+  max-width: 600px;
+}
+
+.panchangBar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: #FDFBF7;
+  border-radius: 12px;
+  border: 1px solid rgba(74, 55, 40, 0.1);
+  width: fit-content;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.panchangItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #8B4513;
+}
+
+.panchangItem span.material-icons-outlined {
+  font-size: 1.25rem;
+  color: #D2691E;
+}
+
+.statsBar {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  background: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(74, 55, 40, 0.1);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: 0 4px 20px rgba(74, 55, 40, 0.05);
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #A67C52;
+}
+
+.statValue {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #2D2420;
+}
+
+.calendarWrapper {
+  flex: 1;
+  background: rgba(253, 250, 245, 0.9);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  border: 1px solid rgba(237, 229, 218, 0.5);
+  overflow: visible;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .scheduleRoot {
+    padding: 1.5rem 1rem;
+    height: auto;
+    min-height: calc(100vh - 72px);
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .panchangWidget {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  .panchangWidget > div[style*="width: '1px'"] {
+    display: none !important;
+  }
+
+  .statsBar {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .statCard {
+    width: 100%;
+  }
+}

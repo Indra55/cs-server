@@ -1,0 +1,911 @@
+/* ═══════════════════════════════════════════
+   DivineLedger — Award-Winning Landing
+   Sacred Manuscript Design System v3
+   ═══════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* === Page Shell === */
+.page {
+  min-height: 100vh;
+  background: #FDFBF7;
+  position: relative;
+  overflow-x: hidden;
+  transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.fadeIn { opacity: 1; }
+.hidden { opacity: 0; pointer-events: none; }
+
+/* === Navbar === */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.75rem 4rem;
+  transition: all 0.4s ease;
+}
+
+.navScrolled {
+  background: rgba(29, 22, 15, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 1rem 4rem;
+}
+
+.navLeft { display: flex; align-items: center; }
+
+.logo {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: -0.01em;
+}
+
+.navCenter {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 3rem;
+}
+
+.navLink {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0; right: 0;
+  height: 1px;
+  background: #C9A84C;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.navLink:hover { color: #FFFFFF; }
+.navLink:hover::after { transform: scaleX(1); }
+
+.navRight { display: flex; align-items: center; }
+
+.getStartedBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.5rem;
+  background: transparent;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.getStartedBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* === Hero Section === */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 4rem 6rem;
+}
+
+.heroBg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+}
+
+.heroBgImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(29, 22, 15, 0.25) 0%,
+    rgba(29, 22, 15, 0.15) 30%,
+    rgba(74, 55, 40, 0.40) 60%,
+    rgba(74, 55, 40, 0.75) 85%,
+    rgba(60, 42, 25, 0.90) 100%
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+}
+
+.heroLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 1.75rem;
+}
+
+.heroTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 6.5rem;
+  font-weight: 400;
+  color: #FFFFFF;
+  line-height: 0.95;
+  margin-bottom: 2rem;
+  letter-spacing: -0.04em;
+}
+
+.heroSubtitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  max-width: 520px;
+  margin-bottom: 3.5rem;
+  font-weight: 400;
+}
+
+.heroBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 1rem 2.5rem;
+  background: rgba(139, 107, 76, 0.85);
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  backdrop-filter: blur(8px);
+}
+
+.heroBtn:hover {
+  background: rgba(139, 107, 76, 1);
+  box-shadow: 0 12px 40px rgba(139, 107, 76, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Scroll indicator */
+.scrollIndicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.5), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(0.6); }
+  50% { opacity: 1; transform: scaleY(1); }
+}
+
+/* === Stats Bar === */
+.statsBar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: #8B6B4C;
+  padding: 3.5rem 4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.statItem {
+  text-align: center;
+  padding: 0.75rem 2rem;
+  position: relative;
+}
+
+.statItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.statValue {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #FFFFFF;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.statLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 0.5rem;
+}
+
+/* === Ritual Reimagined === */
+.ritualSectionWrapper {
+  width: 100%;
+  background-image: linear-gradient(rgba(253, 251, 247, 0.85), rgba(253, 251, 247, 0.85)), url('/image copy.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ritualSection {
+  padding: 8rem 4rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-bottom: 5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  font-style: italic;
+}
+
+/* 3-step process cards */
+.processGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem; /* added gap for floating cards */
+}
+
+.processCard {
+  padding: 3.5rem 3rem;
+  background: rgba(253, 251, 247, 0.95); /* solid cream frosted backing */
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(74, 55, 40, 0.15);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.processCard:hover {
+  background: rgba(139, 107, 76, 0.03);
+}
+
+.processNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(74, 55, 40, 0.12);
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 0.8125rem;
+  color: #8B6B4C;
+  margin-bottom: 2.5rem;
+  transition: all 0.3s ease;
+}
+
+.processCard:hover .processNumber {
+  background: #8B6B4C;
+  color: #FFFFFF;
+  border-color: #8B6B4C;
+}
+
+.processTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.processDesc {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9375rem;
+  color: #6C5D53;
+  line-height: 1.65;
+}
+
+/* === Bento Feature Grid === */
+.bentoSectionWrapper {
+  width: 100%;
+  background-image: linear-gradient(rgba(253, 251, 247, 0.85), rgba(253, 251, 247, 0.85)), url('/image copy 2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bentoSection {
+  padding: 2rem 4rem 8rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.bentoGrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1.25rem;
+}
+
+.bentoCard {
+  background: rgba(253, 251, 247, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(74, 55, 40, 0.15);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bentoCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(60, 42, 25, 0.08);
+}
+
+.bentoLarge {
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+}
+
+.bentoLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #D4492A;
+  margin-bottom: 1.25rem;
+  padding: 0.3rem 0.625rem;
+  background: rgba(212, 73, 42, 0.08);
+  display: inline-block;
+  width: fit-content;
+}
+
+.bentoTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-bottom: 1rem;
+  font-style: italic;
+  line-height: 1.25;
+}
+
+.bentoDesc {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9375rem;
+  color: #6C5D53;
+  line-height: 1.7;
+  max-width: 440px;
+}
+
+/* Sub-cards inside large bento */
+.bentoSubGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: auto;
+  padding-top: 3rem;
+}
+
+.bentoSubCard {
+  background: rgba(253, 251, 247, 0.75);
+  backdrop-filter: blur(6px);
+  padding: 1.75rem;
+  border-radius: 4px;
+  border: 1px solid rgba(74, 55, 40, 0.1);
+  transition: all 0.3s ease;
+}
+
+.bentoSubCard:hover {
+  box-shadow: 0 4px 16px rgba(60, 42, 25, 0.06);
+}
+
+.bentoSubLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #D4492A;
+  margin-bottom: 0.75rem;
+}
+
+.bentoSubTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+.bentoSubDesc {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8125rem;
+  color: #6C5D53;
+  line-height: 1.6;
+}
+
+/* Small bento side cards */
+.bentoSmall {
+  display: flex;
+  flex-direction: column;
+}
+
+.bentoSmallTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+.bentoSmallDesc {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.875rem;
+  color: #6C5D53;
+  line-height: 1.6;
+}
+
+.bentoMetric {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #3C2A19;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  font-style: italic;
+}
+
+.bentoMetricLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8B7E72;
+  margin-top: 0.25rem;
+}
+
+/* Chart in bento */
+.bentoChart {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  display: flex;
+  align-items: flex-end;
+  height: 90px;
+  gap: 3px;
+}
+
+.chartBar {
+  flex: 1;
+  background: rgba(139, 107, 76, 0.2);
+  border-radius: 1px;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.chartBar:nth-child(even) {
+  background: rgba(139, 107, 76, 0.35);
+}
+
+.bentoCard:hover .chartBar {
+  background: rgba(139, 107, 76, 0.3);
+}
+
+.bentoCard:hover .chartBar:nth-child(even) {
+  background: rgba(139, 107, 76, 0.5);
+}
+
+/* === Metrics Row === */
+.metricsSection {
+  padding: 5rem 4rem;
+  max-width: 1600px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(74, 55, 40, 0.06);
+  border-bottom: 1px solid rgba(74, 55, 40, 0.06);
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.metricItem {
+  text-align: left;
+  padding: 1.5rem 2.5rem;
+  position: relative;
+}
+
+.metricItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background: rgba(74, 55, 40, 0.08);
+}
+
+.metricValue {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #3C2A19;
+  line-height: 1;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+.metricLabel {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8B7E72;
+}
+
+/* === Partners Section === */
+.partnersSection {
+  padding: 8rem 4rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.partnersGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.partnerColumnHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.partnerDash {
+  width: 32px;
+  height: 1px;
+  background: #8B6B4C;
+}
+
+.partnerColumnTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.625rem;
+  font-weight: 400;
+  color: #3C2A19;
+  font-style: italic;
+}
+
+.partnerCard {
+  background: #EFECE6;
+  padding: 2.25rem 2.5rem;
+}
+
+.partnerItem {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(74, 55, 40, 0.06);
+  transition: all 0.3s ease;
+}
+
+.partnerItem:last-child {
+  border-bottom: none;
+}
+
+.partnerItem:hover {
+  padding-left: 0.5rem;
+}
+
+.partnerBullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8B6B4C;
+  margin-top: 0.5rem;
+  flex-shrink: 0;
+}
+
+.partnerItemTitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #3C2A19;
+  margin-bottom: 0.5rem;
+}
+
+.partnerItemDesc {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.875rem;
+  color: #6C5D53;
+  line-height: 1.65;
+}
+
+.partnerItemLink {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8B6B4C;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  margin-top: 0.375rem;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.partnerItemLink:hover {
+  color: #3C2A19;
+}
+
+/* === Final CTA === */
+.ctaSection {
+  background: #8B6B4C;
+  padding: 7rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaSection::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -25%;
+  width: 150%; height: 200%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(201, 168, 76, 0.1) 0%,
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 1;
+}
+
+.ctaTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 3rem;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-bottom: 3rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-style: italic;
+}
+
+.ctaActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.ctaBtnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background: transparent;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.ctaBtnOutline:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.ctaBtnFilled {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background: #FFFFFF;
+  color: #3C2A19;
+  border: 1px solid #FFFFFF;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.ctaBtnFilled:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+/* === Footer === */
+.footer {
+  padding: 2rem 4rem;
+  background: #FDFBF7;
+  border-top: 1px solid rgba(74, 55, 40, 0.06);
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.footerBrand {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #3C2A19;
+  font-style: italic;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.footerLinks a {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6875rem;
+  color: #8B7E72;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footerLinks a:hover {
+  color: #3C2A19;
+}
+
+.footerCopyright {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.5625rem;
+  color: #8B7E72;
+  letter-spacing: 0.04em;
+}
+
+/* === Scroll Reveal Animations === */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.revealVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.revealDelay1 { transition-delay: 0.1s; }
+.revealDelay2 { transition-delay: 0.2s; }
+.revealDelay3 { transition-delay: 0.3s; }
+
+/* === Responsive === */
+@media (max-width: 1024px) {
+  .navbar { padding: 1.25rem 2rem; }
+  .navScrolled { padding: 0.75rem 2rem; }
+  .hero { padding: 0 2rem 5rem; }
+  .heroTitle { font-size: 4rem; }
+  .processGrid { grid-template-columns: 1fr; }
+  .bentoGrid { grid-template-columns: 1fr; }
+  .bentoLarge { grid-row: auto; }
+  .partnersGrid { grid-template-columns: 1fr; }
+  .metricsGrid { grid-template-columns: 1fr; }
+  .metricItem:not(:last-child)::after { display: none; }
+  .metricItem { border-bottom: 1px solid rgba(74,55,40,0.06); }
+  .sectionTitle { font-size: 2.5rem; }
+  .ctaTitle { font-size: 2.5rem; }
+  .ritualSection { padding: 5rem 2rem; }
+  .bentoSection { padding: 2rem 2rem 5rem; }
+  .partnersSection { padding: 5rem 2rem; }
+}
+
+@media (max-width: 768px) {
+  .navbar { padding: 1rem 1.5rem; }
+  .navCenter { display: none; }
+  .hero { padding: 0 1.5rem 4rem; }
+  .heroTitle { font-size: 2.75rem; }
+  .heroLabel { font-size: 0.5rem; }
+  .heroSubtitle { font-size: 0.875rem; }
+  .statsBar { grid-template-columns: 1fr; gap: 0.75rem; padding: 2.5rem 1.5rem; }
+  .statItem:not(:last-child)::after { display: none; }
+  .statItem { border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.75rem; }
+  .bentoSubGrid { grid-template-columns: 1fr; }
+  .ctaSection { padding: 5rem 1.5rem; }
+  .ctaActions { flex-direction: column; align-items: center; }
+  .footerContent { flex-direction: column; gap: 1.5rem; text-align: center; }
+  .scrollIndicator { display: none; }
+  .metricsSection { padding: 3rem 1.5rem; }
+}

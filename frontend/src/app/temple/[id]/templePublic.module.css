@@ -1,0 +1,525 @@
+.publicPage {
+  min-height: 100vh;
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  padding-bottom: 5rem;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Noto Serif', serif;
+  font-size: 1.5rem;
+  color: var(--primary-container);
+  animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* Cinematic Hero */
+.heroSection {
+  height: 70vh;
+  min-height: 500px;
+  position: relative;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-end;
+  padding: 4rem;
+  z-index: 1;
+}
+
+.heroGradient {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 50%, transparent 100%);
+  z-index: 2;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 3;
+  color: #ffffff;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.heroTitle {
+  font-family: 'Noto Serif', 'Georgia', serif;
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin: 0.5rem 0;
+  color: #ffffff;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.heroLocation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+}
+
+.heroSubDeity {
+  font-size: 1.5rem;
+  font-style: italic;
+  opacity: 0.9;
+  font-family: 'Noto Serif', serif;
+}
+
+/* Layout */
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: -3rem auto 0;
+  position: relative;
+  z-index: 10;
+  padding: 0 2rem;
+}
+
+/* Scroll Spy Nav */
+.scrollSpy {
+  position: sticky;
+  top: 6rem;
+  height: max-content;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.05);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.scrollSpy ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.scrollSpy li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(60, 42, 25, 0.2);
+  transition: all 0.3s;
+}
+
+.scrollSpy li:hover {
+  color: #5D4037;
+}
+
+.scrollSpy li.activeNav {
+  color: #5D4037;
+}
+
+.scrollSpy li.activeNav .dot {
+  background: #5D4037;
+  transform: scale(1.5);
+}
+
+/* Content Blocks */
+.contentFlow {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding-top: 5rem;
+}
+
+.contentBlock {
+  scroll-margin-top: 100px;
+}
+
+.blockTitle {
+  font-family: 'Noto Serif', serif;
+  font-size: 2.25rem;
+  color: #3C2A19;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(60, 42, 25, 0.05);
+}
+
+/* Identity & Traits */
+.traitsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.traitBadge {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  font-size: 0.95rem;
+  color: #6C5D53;
+  border-left: 4px solid var(--accent-gold);
+}
+
+.traitBadge strong {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #8B7E72;
+  margin-bottom: 0.25rem;
+}
+
+.recognitionAlert {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(223, 172, 85, 0.1);
+  color: #3C2A19;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* History */
+.historyQuoteBlock {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.historyQuoteBlock::before {
+  content: '“';
+  position: absolute;
+  top: -2rem;
+  left: -1rem;
+  font-size: 8rem;
+  color: rgba(60, 42, 25, 0.05);
+  font-family: 'Noto Serif', serif;
+  line-height: 1;
+}
+
+.historyText {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #5D4037;
+  margin-bottom: 1.5rem;
+}
+
+.historyText:first-of-type::first-letter {
+  float: left;
+  font-size: 4.5rem;
+  line-height: 0.8;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  color: #D4492A;
+  font-family: 'Noto Serif', serif;
+  font-weight: 700;
+}
+
+/* Schedule */
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.scheduleCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(60, 42, 25, 0.1);
+  text-align: center;
+}
+
+.scheduleTime {
+  font-family: 'Noto Serif', serif;
+  font-size: 1.5rem;
+  color: #3C2A19;
+  font-weight: bold;
+}
+
+.durationTag {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  color: #8B7E72;
+  font-weight: normal;
+  display: block;
+}
+
+.scheduleName {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #D4492A;
+}
+
+.scheduleType {
+  font-size: 0.8rem;
+  color: #6C5D53;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+/* Catalogue Menu */
+.catalogueStack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.pujaMenuRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+}
+
+.pujaMenuMain {
+  max-width: 60%;
+}
+
+.pujaMenuTitle {
+  font-family: 'Noto Serif', serif;
+  font-size: 1.5rem;
+  color: #3C2A19;
+  margin: 0 0 0.5rem 0;
+}
+
+.pujaMenuDesc {
+  font-size: 0.95rem;
+  color: #6C5D53;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.pujaMenuMeta {
+  display: flex;
+  gap: 1.5rem;
+  color: #8B7E72;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.pujaMenuMeta span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.pujaMenuAction {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.pujaMenuPrice {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #D4492A;
+}
+
+.bookButton {
+  background: #D4492A;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(212, 73, 42, 0.3);
+}
+
+.bookButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 73, 42, 0.4);
+  background: #BF3F22;
+}
+
+.pujaMenuPrior {
+  font-size: 0.75rem;
+  color: #8B7E72;
+  text-transform: uppercase;
+}
+
+/* Priests */
+.priestsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.publicPriestCard {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.priestAvatarPublic {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(223, 172, 85, 0.2), rgba(212, 73, 42, 0.1));
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #D4492A;
+  font-family: 'Noto Serif', serif;
+}
+
+.priestName {
+  font-size: 1.25rem;
+  color: #3C2A19;
+  margin: 0 0 0.25rem 0;
+}
+
+.priestStream {
+  color: #D4492A;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.priestSpecialty {
+  font-size: 0.9rem;
+  color: #6C5D53;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.priestBioPublic {
+  font-size: 0.85rem;
+  color: #8B7E72;
+  line-height: 1.5;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .layoutGrid {
+    grid-template-columns: 1fr;
+  }
+  .scrollSpy {
+    display: none; /* Hide on mobile/tablet */
+  }
+  .heroContent {
+    text-align: center;
+  }
+  .heroLocation {
+    justify-content: center;
+  }
+}
+@media (max-width: 768px) {
+  .heroTitle { font-size: 3rem; }
+  .pujaMenuRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .pujaMenuMain { max-width: 100%; }
+  .pujaMenuAction { align-items: flex-start; width: 100%; }
+  .bookButton { width: 100%; }
+}
+
+.contactPriestBtn {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  background: transparent;
+  border: 1px solid #D4492A;
+  color: #D4492A;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.contactPriestBtn:hover {
+  background: #D4492A;
+  color: white;
+}
+
+.contactRevealed {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed rgba(0,0,0,0.1);
+  text-align: left;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: #3C2A19;
+  text-decoration: none;
+}
+
+.contactItem span {
+  font-size: 18px;
+  color: #D4492A;
+}
+
+.whatsappBtn {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #25D366;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: opacity 0.2s;
+}
+
+.whatsappBtn:hover {
+  opacity: 0.9;
+}
+

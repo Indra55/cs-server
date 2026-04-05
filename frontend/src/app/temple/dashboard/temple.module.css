@@ -1,0 +1,805 @@
+.dashboard {
+  min-height: 100vh;
+  background-color: #FDFBF7;
+  color: #3C2A19;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  padding-bottom: 6rem;
+}
+
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.5rem;
+  color: #8B7E72;
+  font-style: italic;
+}
+
+/* Header & Banner */
+.header {
+  position: relative;
+  width: 100%;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 480px;
+  background-color: #D6D0C4;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.bannerOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 8rem 4rem 4rem;
+  background: linear-gradient(to top, rgba(60, 42, 25, 0.9), transparent);
+  color: white;
+}
+
+.bannerId {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #ffffff;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.templeName {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 400;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.templeLocation {
+  font-size: 1.125rem;
+  color: #ffffff;
+  max-width: 800px;
+}
+
+/* Main Content Layout */
+.mainContent {
+  max-width: 1400px;
+  margin: -3rem auto 0;
+  position: relative;
+  z-index: 10;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.section {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 3.5rem;
+  box-shadow: 0 10px 40px rgba(60, 42, 25, 0.04);
+  border: 1px solid rgba(212, 73, 42, 0.1);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 50px rgba(212, 73, 42, 0.06);
+}
+
+.sectionTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #3C2A19;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  font-style: italic;
+  border-bottom: 1px solid rgba(212, 73, 42, 0.15);
+  padding-bottom: 1rem;
+}
+
+/* Dashboard Overview Section */
+.dashboardStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.statCard {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(60, 42, 25, 0.04);
+  border: 1px solid rgba(74, 55, 40, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.statCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: linear-gradient(to right, #D4492A, #F5B041);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(212, 73, 42, 0.1);
+}
+
+.statCard:hover::before {
+  opacity: 1;
+}
+
+.statLabel {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #8B7E72;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.statValue {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 3.25rem;
+  color: #5D4037;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.animatedNumber {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+}
+
+.fadeText {
+  color: #8B7E72;
+  font-size: 2rem;
+  opacity: 0.7;
+}
+
+.statSubText {
+  font-size: 0.75rem;
+  color: #6C5D53;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px dashed rgba(212, 73, 42, 0.15);
+}
+
+/* Identity Grid */
+.identityGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+}
+
+.idList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.idList li {
+  font-size: 0.9375rem;
+  color: #6C5D53;
+  line-height: 1.5;
+}
+
+.idList strong {
+  color: #3C2A19;
+  font-weight: 600;
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+/* History Accordion */
+.historyContent {
+  max-height: 200px;
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.historyExpanded {
+  max-height: 2000px;
+}
+
+.historyContent::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(to top, white, transparent);
+  transition: opacity 0.4s;
+}
+
+.historyExpanded::after {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.historyText {
+  font-size: 0.9375rem;
+  color: #6C5D53;
+  line-height: 1.8;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.readMoreBtn {
+  background: transparent;
+  border: none;
+  color: #D4492A;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0;
+  margin-top: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.readMoreBtn:hover {
+  color: #A3351C;
+}
+
+/* Timings Table */
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.timingTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.timingTable th {
+  text-align: left;
+  padding: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8B7E72;
+  border-bottom: 2px solid rgba(74, 55, 40, 0.08);
+}
+
+.timingTable td {
+  padding: 1.25rem 1rem;
+  font-size: 0.9375rem;
+  border-bottom: 1px solid rgba(74, 55, 40, 0.05);
+  vertical-align: middle;
+}
+
+.staggerRow {
+  animation: slideUpFade 0.6s backwards;
+}
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.accessBadge {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.accessBadge[data-type="Public"] {
+  background: rgba(46, 125, 50, 0.1);
+  color: #1B5E20;
+}
+
+.accessBadge[data-type="Restricted"] {
+  background: rgba(212, 73, 42, 0.1);
+  color: #A3351C;
+}
+
+/* Live Badge */
+.liveBadgeWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statusLabel {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #8B7E72;
+  letter-spacing: 0.05em;
+}
+
+.statusActive {
+  color: #2E7D32;
+}
+
+.pulsingDot {
+  width: 8px;
+  height: 8px;
+  background-color: #4CAF50;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7); }
+  70% { box-shadow: 0 0 0 6px rgba(76, 175, 80, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0); }
+}
+
+/* Puja Catalogue */
+.catalogueGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 2rem;
+}
+
+.catalogueCard {
+  background: #FDFBF7;
+  border: 1px solid rgba(74, 55, 40, 0.1);
+  padding: 2rem;
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.staggerCol {
+  animation: slideUpFade 0.6s backwards;
+}
+
+.catalogueCard::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #D4492A; /* the gold/red accent */
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.catalogueCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(60, 42, 25, 0.08);
+}
+
+.catalogueCard:hover::after {
+  width: 100%;
+}
+
+.pujaTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.pujaDesc {
+  font-size: 0.875rem;
+  color: #6C5D53;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  min-height: 60px;
+}
+
+.pujaMeta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #3C2A19;
+}
+
+.pujaFooter {
+  border-top: 1px dashed rgba(74, 55, 40, 0.2);
+  padding-top: 1rem;
+  font-size: 0.75rem;
+  color: #8B7E72;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pujaItems {
+  font-style: italic;
+  color: #D4492A;
+}
+
+/* Priests */
+.priestScroll {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 1rem 0 2rem;
+  /* hide scrollbar */
+  scrollbar-width: none;
+}
+
+.priestScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.priestCard {
+  flex: 0 0 400px;
+  scroll-snap-align: start;
+  background: #FDFBF7;
+  border: 1px solid rgba(74, 55, 40, 0.1);
+  padding: 2.5rem;
+  border-radius: 4px;
+}
+
+.priestHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.avatarPlaceholder {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #EEDACB;
+  color: #3C2A19;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  transition: all 0.4s;
+  box-shadow: 0 0 0 0 rgba(212, 73, 42, 0);
+}
+
+.priestCard:hover .avatarPlaceholder {
+  background: #D4492A;
+  color: white;
+  box-shadow: 0 0 0 6px rgba(212, 73, 42, 0.15);
+}
+
+.priestName {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.25rem;
+  margin: 0 0 0.25rem;
+}
+
+.priestStream {
+  font-size: 0.8125rem;
+  color: #8B7E72;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.priestStats {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.statLabel {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #8B7E72;
+  margin-bottom: 0.5rem;
+}
+
+.expNumber {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 2.5rem;
+  color: #5D4037;
+  line-height: 1;
+}
+
+.statSub {
+  font-size: 0.6875rem;
+  color: #6C5D53;
+  margin-top: 0.25rem;
+}
+
+.statText {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #3C2A19;
+  line-height: 1.4;
+}
+
+.langPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.pill {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.625rem;
+  background: rgba(60, 42, 25, 0.05);
+  color: #3C2A19;
+  border-radius: 100px;
+}
+
+.priestBio {
+  font-size: 0.875rem;
+  color: #6C5D53;
+  line-height: 1.7;
+  margin: 0;
+  border-top: 1px dashed rgba(74, 55, 40, 0.15);
+  padding-top: 1.5rem;
+}
+
+/* Facilities Grid (Full View) */
+.facilitiesListFull {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.facilityItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9375rem;
+  color: #3C2A19;
+  font-weight: 500;
+  animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) backwards;
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(74, 55, 40, 0.05);
+  box-shadow: 0 4px 12px rgba(60, 42, 25, 0.02);
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.facIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #EEDACB;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.facIcon::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px; height: 10px;
+  background: #D4492A;
+  border-radius: 50%;
+}
+
+/* Responsive */
+/* Modern Redesigns */
+.idGridModern {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.idItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: rgba(60, 42, 25, 0.05);
+  border-left: 3px solid #5D4037;
+  border-radius: 4px;
+}
+
+.idIcon {
+  color: #5D4037;
+  font-size: 1.5rem;
+}
+
+.idText {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9375rem;
+  color: var(--on-surface-variant);
+  line-height: 1.4;
+}
+
+.idText strong {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5D4037;
+  margin-bottom: 0.25rem;
+}
+
+.historyModern {
+  max-height: 250px;
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.8s;
+  padding: 2.5rem;
+  background: rgba(60, 42, 25, 0.03);
+  border-radius: 8px;
+}
+
+.historyModern::before {
+  content: "“";
+  position: absolute;
+  top: -10px;
+  left: 15px;
+  font-size: 6rem;
+  color: rgba(60, 42, 25, 0.1);
+  font-family: 'Noto Serif', Georgia, serif;
+  line-height: 1;
+}
+
+.historyModern.historyExpanded {
+  max-height: 2000px;
+}
+
+.historyModern::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(to top, #FDFBF7, transparent);
+  transition: opacity 0.4s;
+}
+
+.historyModern.historyExpanded::after {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.historyTextModern {
+  font-size: 1.05rem;
+  color: #3C2A19;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 2;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.historyTextModern:first-of-type::first-letter {
+  float: left;
+  font-size: 4rem;
+  line-height: 0.8;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  color: #5D4037;
+  font-family: 'Noto Serif', Georgia, serif;
+  font-weight: 700;
+}
+
+.catalogueListModern {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.catalogueRow {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed rgba(60, 42, 25, 0.15);
+  animation: slideUpFade 0.6s backwards;
+}
+
+.catalogueHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.catalogueTitle {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #3C2A19;
+  margin: 0;
+}
+
+.catalogueDots {
+  flex-grow: 1;
+  border-bottom: 2px dotted rgba(60, 42, 25, 0.15);
+  margin: 0 1rem;
+  position: relative;
+  top: -6px;
+}
+
+.cataloguePrice {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #5D4037;
+}
+
+.catalogueMeta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #8B7E72;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.catalogueDesc {
+  font-size: 0.9375rem;
+  color: #6C5D53;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .identityGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .templeName { font-size: 2.5rem; }
+  .bannerOverlay { padding: 4rem 2rem 2rem; }
+  .catalogueGrid { grid-template-columns: 1fr; }
+  .priestCard { flex: 0 0 300px; }
+  .priestStats { grid-template-columns: 1fr; }
+  .dashboardStatsGrid { grid-template-columns: 1fr; }
+  .facilitiesListFull { grid-template-columns: 1fr; }
+  .section { padding: 2rem 1.5rem; }
+  .mainContent { padding: 0 1rem; margin-top: -2rem; }
+  
+  /* Mobile table scrolling fix */
+  .tableWrapper {
+    margin: 0 -1.5rem;
+    padding: 0 1.5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

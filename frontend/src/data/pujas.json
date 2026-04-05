@@ -1,0 +1,453 @@
+{
+  "pujas": [
+    {
+      "id": "durga_puja_shodashopachara",
+      "title": "Shodashopachara Durga Puja Vidhi",
+      "description": "Durga Puja including sixteen steps as part of Shodashopachara Vidhi.",
+      "steps": [
+        {
+          "name": "Dhyana and Avahana",
+          "description": "Puja begins with the meditation and invocation of Goddess Durga. Chanted in front of Devi Durga Murti, by showing Avahan Mudra.",
+          "mudra": "Avahana Mudra (formed by joining both palms and folding both thumbs inwards)",
+          "mantra": "“Sarvamangala Mangalye Shive Sarvartha Sadhike।\nSharanye Tryambake Gauri Narayani Namoastu Te॥\nBrahmarupe Sadanande Paramananda Svarupini।\nDruta Siddhiprade Devi Narayani Namoastu Te॥\nSharanagatadinartaparitranaparayane।\nSarvasyarttihare Devi Narayani Namoastu Te॥\nOm Bhurbhuvah Svah Durgadevyai Namah \nAvahanam Samarpayami॥”"
+        },
+        {
+          "name": "Asana",
+          "description": "Five flowers for Anjali are taken and left in front of the Murti to offer seat to Goddess Durga.",
+          "mantra": "“Aneka Ratnasamyuktam Nanamanigananvitam।\nKartasvaramayam Divyamasanam Pratigrihyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah \nAsanam Samarpayami॥”"
+        },
+        {
+          "name": "Padya Prakshalana",
+          "description": "Water offered to Her to wash the feet.",
+          "mantra": "“Gangadi Sarvatirthebhyo Maya Prarthanayahritam।\nToyametatsukhasparsha Padyartham Pratigrihyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nPadyam Samarpayami॥”"
+        },
+        {
+          "name": "Arghya Samarpan",
+          "description": "Scented water offered to Goddess Durga.",
+          "mantra": "“Gandhapushpakshatairyuktamarghyam Sampaditam Maya।\nGrihana Tvam Mahadevi Prasanna Bhava Sarvada॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nArghyam Samarpayami॥”"
+        },
+        {
+          "name": "Achamana Samarpan",
+          "description": "Water offered to Goddess Durga for Achamana.",
+          "mantra": "“Achamyatam Tvaya Devi Bhakti Me Hyachalam Kuru।\nIpsitam Me Varam Dehi Paratra Cha Param Gatim॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nAchamaniyam Jalam Samarpayami॥”"
+        },
+        {
+          "name": "Snana",
+          "description": "Water offered for bath.",
+          "mantra": "“Payodadhi Ghritam Kshiram Sitaya Cha Samanvitam।\nPanchamritamanenadya Kuru Snanam Dayanidhe॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nSnaniyam Jalam Samarpayami॥”"
+        },
+        {
+          "name": "Vastra",
+          "description": "Offering Moli as new clothes to Goddess Durga.",
+          "mantra": "“Vastram Cha Soma Daivatyam Lajjayastu Nivaranam।\nMaya Niveditam Bhaktya Grihana Parameshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nVastram Samarpayami॥”"
+        },
+        {
+          "name": "Abhushana Samarpan",
+          "description": "Offering jewelry to Goddess Durga.",
+          "mantra": "“Hara Kankana Keyura Mekhala Kundaladibhih।\nRatnadhyam Kundalopetam Bhushanam Pratigrihyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nAbhushanam Samarpayami॥”"
+        },
+        {
+          "name": "Chandan Samarpan",
+          "description": "Offering Chandan (Sandalwood) to Goddess Durga.",
+          "mantra": "“Paramananda Saubhagyam Paripurnam Digantare।\nGrihana Paramam Gandham Kripaya Parameshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nChandanam Samarpayami॥”"
+        },
+        {
+          "name": "Roli Samarpan",
+          "description": "Offering Roli (Kumkuma) as symbol of Akhand Saubhagya.",
+          "mantra": "“Kumkumam Kantidam Divyam Kamini Kama Sambhavam।\nKumkumenarchite Devi Prasida Parameshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nKumkumam Samarpayami॥”"
+        },
+        {
+          "name": "Kajjalarpan",
+          "description": "Offering Kajal to Goddess Durga.",
+          "mantra": "“Kajjalam Kajjalam Ramyam Subhage Shantikarike।\nKarpura Jyotirutpannam Grihana Parameshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nKajjalam Samarpayami॥”"
+        },
+        {
+          "name": "Mangal Dravyarpana",
+          "description": "A set of auspicious items offered sequentially.",
+          "substeps": [
+            {
+              "name": "Saubhagya Sutra",
+              "mantra": "“Saubhagyasutram Varade Suvarna Mani Samyute।\nKanthe Badhnami Deveshi Saubhagyam Dehi Me Sada॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nSaubhagyasutram Samarpayami॥”"
+            },
+            {
+              "name": "Sugandhita Dravya",
+              "description": "Offering scent.",
+              "mantra": "“Chandanagaru Karpuriaih Samyutam Kunkumam Tatha।\nKasturyadi Sugandhashcha Sarvangeshu Vilepanam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nSugandhitadravyam Samarpayami॥”"
+            },
+            {
+              "name": "Haridra Samarpan",
+              "description": "Offering turmeric.",
+              "mantra": "“Haridraranjite Devi Sukha Saubhagyadayini।\nTasmattvam Pujayamyatra Sukhashantim Prayaccha Me॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nHaridrachurnam Samarpayami॥”"
+            },
+            {
+              "name": "Akshata Samarpan",
+              "description": "Offering Akshata (unbroken rice).",
+              "mantra": "“Ranjitah Kankumaudyena Na Akshatashchatishobhanah।\nMamaisha Devi Danena Prasanna Bhava Shobhane॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nAkshatan Samarpayami॥”"
+            }
+          ]
+        },
+        {
+          "name": "Pushpanjali",
+          "description": "Offering flower Anjali.",
+          "mantra": "“Mandara Parijatadi Patali Ketakani Cha।\nJati Champaka Pushpani Grihanemani Shobhane॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nPushpanjalim Samarpayami॥”"
+        },
+        {
+          "name": "Bilvapatra",
+          "description": "Offering Bael leaves.",
+          "mantra": "“Amritodbhava Shrivriksho Mahadevi! Priyah Sada।\nBilvapatram Prayacchami Pavitram Te Sureshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nBilvapatrani Samarpayami॥”"
+        },
+        {
+          "name": "Dhoop Samarpan",
+          "description": "Offering Dhoop (incense).",
+          "mantra": "“Dashanga Guggula Dhupam Chandanagaru Samyutam।\nSamarpitam Maya Bhaktya Mahadevi! Pratigrihyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nDhupamaghrapayami॥”"
+        },
+        {
+          "name": "Deep Samarpan",
+          "description": "Offering lamp.",
+          "mantra": "“Ghritavarttisamayuktam Mahatejo Mahojjvalam।\nDipam Dasyami Deveshi! Suprita Bhava Sarvada॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nDeepam Darshayami॥”"
+        },
+        {
+          "name": "Naivedya",
+          "description": "Offering food.",
+          "mantra": "“Annam Chaturvidham Svadu Rasaih Shadbhih Samanvitam।\nNaivedya Grihyatam Devi! Bhakti Me Hyachala Kuru॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nNaivedyam Nivedayami॥”"
+        },
+        {
+          "name": "Rituphala",
+          "description": "Offering seasonal fruits.",
+          "mantra": "“Drakshakharjura Kadaliphala Samrakapitthakam।\nNarikelekshujambadi Phalani Pratigrihyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nRituphalani Samarpayami॥”"
+        },
+        {
+          "name": "Achamana",
+          "description": "Water offered for Achamana.",
+          "mantra": "“Kamarivallabhe Devi Karvachamanamambike।\nNirantaramaham Vande Charanau Tava Chandike॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nAchamaniyam Jalam Samarpayami॥”"
+        },
+        {
+          "name": "Narikela Samarpan",
+          "description": "Offering coconut.",
+          "mantra": "“Narikelam Cha Narangim Kalingamanjiram Tva।\nUrvaruka Cha Deveshi Phalanyetani Gahyatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nNarikelam Samarpayami॥”"
+        },
+        {
+          "name": "Tambula",
+          "description": "Offering Tambula (Paan).",
+          "mantra": "“Elalavangam Kasturi Karpuraih Pushpavasitam।\nVitikam Mukhavasartha Samarpayami Sureshwari॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nTambulam Samarpayami॥”"
+        },
+        {
+          "name": "Dakshina",
+          "description": "Offering monetary gift.",
+          "mantra": "“Puja Phala Samriddhayartha Tavagre Svarnamishwari।\nSthapitam Tena Me Prita Purnan Kuru Manoratham॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nDakshinam Samarpayami॥”"
+        },
+        {
+          "name": "Pustak Puja and Kanya Pujan",
+          "description": "Worship of holy books, lamp, and young girls.",
+          "substeps": [
+            {
+              "name": "Pustak Puja",
+              "description": "Worshipping books used during Puja.",
+              "mantra": "“Namo Devyai Mahadevyai Shivayai Satatam Namah।\nNamah Prakrityai Bhadrayai Niyatah Pranatah Smatam॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nPustaka Pujayami॥”"
+            },
+            {
+              "name": "Deep Puja",
+              "description": "Lightening and worshipping Deep Deva.",
+              "mantra": "“Shubham Bhavatu Kalyanamarogyam Pushtivardhanam।\nAtmatattva Prabodhaya Dipajyotirnamoastu Te॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nDeepam Pujayami॥”"
+            },
+            {
+              "name": "Kanya Pujan",
+              "description": "Inviting girls for meal and offering gifts.",
+              "mantra": "“Sarvasvarupe! Sarveshe Sarvashakti Svarupini।\nPujam Grihana Kaumari! Jaganmatarnamoastu Te॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nKanya Pujayami॥”"
+            }
+          ]
+        },
+        {
+          "name": "Nirajan",
+          "description": "Aarti performed with camphor.",
+          "mantra": "“Nirajanam Sumangalyam Karpurena Samanvitam।\nChandrarkavahni Sadrisham Mahadevi! Namoastu Te॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nKarpura Nirajanam Samarpayami॥”"
+        },
+        {
+          "name": "Pradakshina",
+          "description": "Symbolic circumambulation with flowers.",
+          "mantra": "“Pradakshinam Trayam Devi Prayatnena Prakalpitam।\nPashyadya Pavane Devi Ambikayai Namoastu Te॥\nOm Bhurbhuvah Svah Durgadevyai Namah\nPradakshinam Samarpayami॥”"
+        },
+        {
+          "name": "Kshamapan",
+          "description": "Asking for pardon for any mistakes.",
+          "mantra": "“Aparadha Shatam Devi Matkritam Cha Dine Dine।\nKshamyatam Pavane Devi-Devesha Namoastu Te॥”"
+        }
+      ]
+    },
+    {
+      "id": "ganesha_chaturthi_puja",
+      "title": "Ganesha Chaturthi Puja Vidhi (Shodashopachara)",
+      "description": "Steps for Ganesha Chaturthi invocation and worship.",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Avahanam and Pratishthapanam",
+          "description": "Invocation and installation of Lord Ganesha.",
+          "substeps": [
+            {
+              "name": "Avahanam",
+              "description": "Invocation of Lord Ganesha.",
+              "mantra_sanskrit": "हे हेरम्ब! त्वमेह्येहि ह्यम्बिकात्र्यम्बकात्मज।\nसिद्धिबुद्धिपते त्र्यक्ष लक्षलाभपितुः पितः॥\nनागास्यं नागहारं त्वां गणराजं चतुर्भुजम्।\nभूषितं स्वायुधैर्दिव्यैः पाशाङ्कुशपरस्वधैः॥",
+              "mantra_transliteration": "He Heramba Tvamehyehi Hyambikatryambakatmaja।\nSiddhibuddhipate Tryaksha Lakshalabhapituh Pitah॥\nNagasyam Nagaharam Tvam Ganarajam Chaturbhujam।\nBhushitam Svayudhairdivyaih Pashankushaparashvadhaih॥"
+            },
+            {
+              "name": "Pratishthapanam",
+              "description": "Installing Lord Ganesha into the statue.",
+              "mantra_sanskrit": "अस्यै प्राणाः प्रतिष्ठन्तु अस्यै प्राणा क्षरन्तु च।\nअस्यै देवत्वमर्चायै मामहेति च कश्चन॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nसुप्रतिष्ठो वरदो भव॥",
+              "mantra_transliteration": "Asyai Pranah Pratishthantu Asyai Prana Ksharantu Cha।\nAsyai Devatvamarchayai Mamaheti Cha Kashchana॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nSupratishtho Varado Bhava॥"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Asana-Samarpanam",
+          "description": "Offering seat with five flowers in Anjali.",
+          "mantra_sanskrit": "विचित्ररत्नखचितं दिव्यास्तरणसंयुतम्।\nस्वर्णसिंहासनं चारु गृहाण गुहाग्रज॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nआसनं समर्पयामि॥",
+          "mantra_transliteration": "Vichitraratnakhachitam Divyastaranasamyutam।\nSwarnasimhasanam Charu Grihana Guhagraja॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nAsanam Samarpayami॥"
+        },
+        {
+          "number": 3,
+          "name": "Padya-Samarpanam",
+          "description": "Offering water to wash the feet.",
+          "mantra_sanskrit": "ॐ सर्वतीर्थसमुद्भूतं पाद्यं गन्धादिभिर्युतम्।\nगजानन गृहाणेदं भगवान् भक्तवत्सलः॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nपादयोः पाद्यं समर्पयामि॥",
+          "mantra_transliteration": "Om Sarvatirthasamudbhutam Padyam Gandhadibhiryutam।\nGajanana Grihanedam Bhagawan Bhaktavatsalah॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nPadayoh Padyam Samarpayami॥"
+        },
+        {
+          "number": 4,
+          "name": "Arghya-Samarpanam",
+          "description": "Offering scented water.",
+          "mantra_sanskrit": "ॐ गणाध्यक्ष नमस्तेऽस्तु गृहाण करुणाकर।\nअर्घ्यं च फलसंयुक्तं गन्धमाल्याक्षतैर्युतम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nहस्तयोरर्घ्यं समर्पयामि॥",
+          "mantra_transliteration": "Om Ganadhyaksha Namasteastu Grihana Karunakara।\nArghyam Cha Phalasamyuktam Gandhamalyakshatairyutam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nHastayorarghyam Samarpayami॥"
+        },
+        {
+          "number": 5,
+          "name": "Achamanam",
+          "description": "Offering water for Achamana.",
+          "mantra_sanskrit": "विघ्नराज नमस्तुभ्यं त्रिदशैरभिवन्दित।\nगङ्गोदकेन देवेश कुरुष्वाचमनं प्रभो॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nमुखे आचमनीयं समर्पयामि॥",
+          "mantra_transliteration": "Vighnaraja Namastubhyam Tridashairabhivandita।\nGangodakena Devesha Kurushwachamanam Prabho॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nMukhe Achamaniyam Samarpayami॥"
+        },
+        {
+          "number": 6,
+          "name": "Snana Mantra",
+          "description": "Various baths offered to Lord Ganesha.",
+          "substeps": [
+            {
+              "name": "Snanam",
+              "description": "Initial bath with pure water.",
+              "mantra_sanskrit": "मन्दाकिन्यास्तु यद्वारि सर्वपापहरं शुभम्।\nतदिदं कल्पितं देव स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nसर्वाङ्गस्नानं समर्पयामि॥",
+              "mantra_transliteration": "Mandakinyastu Yadvari Sarvapapaharam Shubham।\nTadidam Kalpitam Deva Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nSarvanga-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Panchamrita-Snanam",
+              "description": "Bath with a mixture of milk, curd, honey, Ghee, and sugar.",
+              "mantra_sanskrit": "पञ्चामृतं मयाऽऽनीतं पयो दधि घृतं मधु।\nशर्करा च समायुक्तं स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nपञ्चामृत-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Panchamritam Mayaanitam Payo Dadhi Ghritam Madhu।\nSharkara Cha Samayuktam Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nPanchamrita-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Payah/Dugdha-Snanam",
+              "description": "Bath with milk (Paya).",
+              "mantra_sanskrit": "कामधेनुसमुद्भूतं सर्वेषां जीवनं परम्।\nतेजः पुष्टिकरं दिव्यं स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nपयः-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Kamadhenusamudbhutam Sarvesham Jivanam Param।\nTejah Pushtikaram Divyam Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nPayah-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Dadhi-Snanam",
+              "description": "Bath with curd.",
+              "mantra_sanskrit": "पयसस्तु समुद्भूतं मधुराम्लं शशिप्रभम्।\nदध्यानीतं मया देव स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nदधि-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Payasastu Samudbhutam Madhuramlam Shashiprabham।\nDadhyanitam Maya Deva Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nDadhi-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Ghrita-Snanam",
+              "description": "Bath with Ghee.",
+              "mantra_sanskrit": "नवनीत-समुत्पन्नं सर्वसंतोषकारकम्।\nघृतं तुभ्यं प्रदास्यामि स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nघृत-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Navanita-Samutpannam Sarvasantoshakarakam।\nGhritam Tubhyam Pradasyami Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nGhrita-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Madhu-Snanam",
+              "description": "Bath with honey.",
+              "mantra_sanskrit": "पुष्परेणुसमुद्भूतं सुस्वादु मधुरं मधु।\nतेजः पुष्टिकरं दिव्यं स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nमधु-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Pushparenusamudbhutam Suswadu Madhuram Madhu।\nTejah Pushtikaram Divyam Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nMadhu-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Sharkara-Snanam",
+              "description": "Bath with sugar.",
+              "mantra_sanskrit": "इक्षुरससमुद्भूतां शर्करां पुष्टिदां शुभाम्।\nमलापहारिकां दिव्यां स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nशर्करा-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Ikshurasasamudbhutam Sharkaram Pushtidam Shubham।\nMalapaharikam Divyam Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nSharkara-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Suvasita-Snanam",
+              "description": "Bath with scented oil.",
+              "mantra_sanskrit": "चम्पाकाशेकबकुल-मालती-मोगरादिभिः।\nवासितं स्निग्धताहेतुर्तैलं चारु प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nसुवासित-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Champakashekabakula-Malati-Mogaradibhih।\nVasitam Snigdhataheturtailam Charu Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nSuvasita-Snanam Samarpayami॥"
+            },
+            {
+              "name": "Shuddhodaka-Snanam",
+              "description": "Bath with pure water (Gangajal).",
+              "mantra_sanskrit": "गङ्गा च यमुना चैव गोदावरी सरस्वती।\nनर्मदा-सिन्धु-कावेरी स्नानार्थं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nशुद्धोदक-स्नानं समर्पयामि॥",
+              "mantra_transliteration": "Ganga Cha Yamuna Chaiva Godavari Saraswati।\nNarmada-Sindhu-Kaveri Snanartham Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nShuddhodaka-Snanam Samarpayami॥"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "name": "Vastra-Samarpanam and Uttariya-Samarpanam",
+          "description": "Offering new clothes (Moli) and upper body cloth.",
+          "substeps": [
+            {
+              "name": "Vastra-Samarpanam",
+              "description": "Offering Moli as new clothes.",
+              "mantra_sanskrit": "शीतवातोष्णसन्त्राणं लज्जाया रक्षणं परम्।\nदेहालङ्करणं वस्त्रमतः शान्तिं प्रयच्छ मे॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nवस्त्रं समर्पयामि॥",
+              "mantra_transliteration": "Shitavatoshnasantranam Lajjaya Rakshanam Param।\nDehalankaranam Vastramatah Shantim Prayachchha Me॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nVastram Samarpayami॥"
+            },
+            {
+              "name": "Uttariya-Samarpanam",
+              "description": "Offering clothes for upper body parts.",
+              "mantra_sanskrit": "उत्तरीयं तथा देव नानाचित्रितमुत्तमम्।\nगृहाणेदं मया भक्त्या दत्तं तत् सफलीकुरु॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nउत्तरीयं समर्पयामि॥",
+              "mantra_transliteration": "Uttariyam Tatha Deva Nanachitritamuttamam।\nGrihanedam Maya Bhaktya Dattam Tat Saphalikuru॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nUttariyam Samarpayami॥"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "name": "Yajnopavita-Samarpanam",
+          "description": "Offering sacred thread (Yajnopavita).",
+          "mantra_sanskrit": "नवभिस्तन्तुभिर्युक्तं त्रिगुणं देवतामयम्।\nउपवीतं मया दत्तं गृहाण परमेश्वर॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nयज्ञोपवीतं समर्पयामि॥",
+          "mantra_transliteration": "Navabhistantubhiryuktam Trigunam Devatamayam।\nUpavitam Maya Dattam Grihana Parameshwara॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nYajnopavitam Samarpayami॥"
+        },
+        {
+          "number": 9,
+          "name": "Gandhah",
+          "description": "Offering scent.",
+          "mantra_sanskrit": "श्रीखण्डं चन्दनं दिव्यं गन्धाढ्यं सुमनोहरम्।\nविलेपणं सुरश्रेष्ठ चन्दनं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nगन्धं समर्पयामि॥",
+          "mantra_transliteration": "Shrikhandam Chandanam Divyam Gandhadhyam Sumanoharam।\nVilepanam Surashreshtha Chandanam Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nGandham Samarpayami॥"
+        },
+        {
+          "number": 10,
+          "name": "Akshatah",
+          "description": "Offering Akshata (unbroken rice).",
+          "mantra_sanskrit": "अक्षताश्च सुरश्रेष्ठ कुङ्कुमाक्ताः सुशोभिताः।\nमया निवेदिता भक्त्या गृहाण परमेश्वर॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nअक्षतान् समर्पयामि॥",
+          "mantra_transliteration": "Akshatashcha Surashreshtha Kumkumaktah Sushobhitah।\nMaya Nivedita Bhaktya Grihana Parameshwara॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nAkshatan Samarpayami॥"
+        },
+        {
+          "number": 11,
+          "name": "Pushpa Mala, Shami Patra, Durvankura, Sindoor",
+          "description": "Offering garland, Shami leaves, Durva, and Sindoor.",
+          "substeps": [
+            {
+              "name": "Pushpa-Mala",
+              "description": "Offering garland made of flowers.",
+              "mantra_sanskrit": "माल्यादीनि सुगन्धीनि माल्यत्यादीनि वै प्रभो।\nमयाहृतानि पुष्पाणि गृह्यन्तां पूजनाय भोः॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nपुष्पमालां समर्पयामि॥",
+              "mantra_transliteration": "Malyadini Sugandhini Malyatyadini Vai Prabho।\nMayahritani Pushpani Grihyantam Pujanaya Bhoh॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nPushpamalam Samarpayami॥"
+            },
+            {
+              "name": "Shami-Patram",
+              "description": "Offering Shami leaves.",
+              "mantra_sanskrit": "त्वत्प्रियाणि सुपुष्पाणि कोमलानि शुभानि वै।\nशमीदलानि हेरम्ब गृहाण गणनायक॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nशमी-पत्राणि समर्पयामि॥",
+              "mantra_transliteration": "Tvatpriyani Supushpani Komalani Shubhani Vai।\nShamidalani Heramba Grihana Gananayaka॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nShami-Patrani Samarpayami॥"
+            },
+            {
+              "name": "Durvankurah",
+              "description": "Offering Durva grass with leaflets.",
+              "mantra_sanskrit": "दूर्वाङ्कुरान् सुहरितानमृतान् मङ्गलप्रदान्।\nआनीतांस्तव पूजार्थं गृहाण गणनायक॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nदूर्वाङ्कुरान् समर्पयामि॥",
+              "mantra_transliteration": "Durvankuran Suharitanamritan Mangalapradan।\nAnitanstava Pujartham Grihana Gananayaka॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nDurvankuran Samarpayami॥"
+            },
+            {
+              "name": "Sinduram",
+              "description": "Offering Sindoor for Tilak.",
+              "mantra_sanskrit": "सिन्दूरं शोभनं रक्तं सौभाग्यं सुखवर्धनम्।\nशुभदं कामदं चैव सिन्दूरं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nसिन्दूरं समर्पयामि॥",
+              "mantra_transliteration": "Sinduram Shobhanam Raktam Saubhagyam Sukhavardhanam।\nShubhadam Kamadam Chaiva Sinduram Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nSinduram Samarpayami॥"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "name": "Dhupah",
+          "description": "Offering Dhoop (incense).",
+          "mantra_sanskrit": "वनस्पतिरसोद्भूतो गन्धाढ्यो गन्ध उत्तमः।\nआघ्रेयः सर्वदेवानां धूपोऽयं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nधूपमाघ्रापयामि॥",
+          "mantra_transliteration": "Vanaspatirasodbhuto Gandhadhyo Gandha Uttamah।\nAghreyah Sarvadevanam Dhupoayam Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nDhupamaghrapayami॥"
+        },
+        {
+          "number": 13,
+          "name": "Dipa-Samarpana",
+          "description": "Offering deepa (lamp).",
+          "mantra_sanskrit": "साज्यं त्रिवर्तिसंयुक्तं वह्निना योजितं मया।\nदीपं गृहाण देवेश त्रैलोक्यतिमिरापहम्॥\nभक्त्या दीपं प्रयच्छामि देवाय परमात्मने।\nत्राहि मां नरकाद्घोराद्दीपज्योतिर्नमोऽस्तुते॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nदीपं दर्शयामि॥",
+          "mantra_transliteration": "Sajyam Trivartisamyuktam Vahnina Yojitam Maya।\nDipam Grihana Devesha Trailokyatimirapaham॥\nBhaktya Dipam Prayachchhami Devaya Paramatmane।\nTrahi Mam Narakadghoraddipajyotirnamoastute॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nDipam Darshayami॥"
+        },
+        {
+          "number": 14,
+          "name": "Naivedya-Samarpanam and Karodvartana",
+          "description": "Offering food and scented water for hands.",
+          "substeps": [
+            {
+              "name": "Naivedya-Nivedanam",
+              "description": "Offering food (Modaks, fruits, etc.).",
+              "mantra_sanskrit": "नैवेद्यं गृह्यतां देव भक्तिं मे ह्यचलां कुरु।\nईप्सितं मे वरं देहि परत्र च परां गतिम्॥\nशर्करा-खण्ड-खाद्यानि दधि-क्षीर-घृतानि च।\nआहारं भक्ष्यभोज्यं च नैवेद्यं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nनैवेद्यं मोदकमयऋतुफलानि च समर्पयामि॥",
+              "mantra_transliteration": "Naivedyam Grihyatam Deva Bhaktim Me Hyachalam Kuru।\nIpsitum Me Varam Dehi Paratra Cha Param Gatim॥\nSharkara-Khanda-Khadyani Dadhi-Kshira-Ghritani Cha।\nAharam Bhakshya-Bhojyam Cha Naivedyam Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nNaivedyam Modakamayarituphalani Cha Samarpayami॥"
+            },
+            {
+              "name": "Chandana-Karodvartanam",
+              "description": "Offering Chandana for hands.",
+              "mantra_sanskrit": "चन्दनं मलयोद्भूतं कस्तूर्यादि-समन्वितम्।\nकरोद्वर्तनकं देव गृहाण परमेश्वर॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nचन्दनेन करोद्वर्तनं समर्पयामि॥",
+              "mantra_transliteration": "Chandanam Malayodbhutam Kasturyadi-Samanvitam।\nKarodvartanakam Deva Grihana Parameshwara॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nChandanena Karodvartanam Samarpayami॥"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "name": "Tambula, Narikela and Dakshina Samarpanam",
+          "description": "Offering Paan, coconut, and gift.",
+          "substeps": [
+            {
+              "name": "Tambula-Samarpanam",
+              "description": "Offering Tambula (Paan).",
+              "mantra_sanskrit": "ॐ पूगीफलं महद्दिव्यं नागवल्लीदलैर्युतम्।\nएलाचूर्णादिसंयुक्तं ताम्बूलं प्रतिगृह्यताम्॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nमुख-वासार्थम्-एला-पूगी-फलादि-सहितं ताम्बूलं समर्पयामि॥",
+              "mantra_transliteration": "Om Pugiphalam Mahaddivyam Nagavallidalairyutam।\nElachurnadisamyuktam Tambulam Pratigrihyatam॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nMukha-Vasartham-Ela-Pugi-Phaladi-Sahitam Tambulam Samarpayami॥"
+            },
+            {
+              "name": "Narikela-Samarpanam",
+              "description": "Offering coconut.",
+              "mantra_sanskrit": "इदं फलं मया देव स्थापितं पुरतस्तव।\nतेन मे सफलावाप्तिर्भवेज्जन्मनि जन्मनि॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nनारिकेल-फलं समर्पयामि॥",
+              "mantra_transliteration": "Idam Phalam Maya Deva Sthapitam Puratastava।\nTena Me Saphalavaptirbhavejjanmani Janmani॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nNarikela-Phalam Samarpayami॥"
+            },
+            {
+              "name": "Dakshina-Samarpanam",
+              "description": "Offering Dakshina (monetary gift).",
+              "mantra_sanskrit": "हिरण्यगर्भगर्भस्थं हेमबीजं विभावसोः।\nअनन्तपुण्यफलदमततः शान्तिं प्रयच्छ मे॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nद्रव्य-दक्षिणां समर्पयामि॥",
+              "mantra_transliteration": "Hiranyagarbhagarbhastham Hemabijam Vibhavasoh।\nAnantapunyaphaladamatah Shantim Prayachchha Me॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nDravya-Dakshinam Samarpayami॥"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "name": "Nirajanam and Visarjanam",
+          "description": "Consecration with Aarti and conclusion.",
+          "substeps": [
+            {
+              "name": "Nirajana/Aarti",
+              "description": "Performing Lord Ganesha Aarti.",
+              "mantra_sanskrit": "कदलीगर्भसम्भूतं कर्पूरं तु प्रदीपितम्।\nआरार्तिक्यमहं कुर्वे पश्य मे वरदो भव॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nकर्पूर-नीराजनं समर्पयामि॥",
+              "mantra_transliteration": "Kadaligarbhasambhutam Karpuram Tu Pradipitam।\nArartikyamaham Kurve Pashya Me Varado Bhava॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nKarpura-Nirajanam Samarpayami॥"
+            },
+            {
+              "name": "Pushpanjali-Arpanam",
+              "description": "Offering flowers with Pushpanjali.",
+              "mantra_sanskrit": "नानासुगन्धि-पुष्पाणि यथा कालोद्भवानि च।\nपुष्पाञ्जलिं मया दत्तां गृहाण परमेश्वर॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nमन्त्र-पुष्पाञ्जलिं समर्पयामि॥",
+              "mantra_transliteration": "Nanasugandhi-Pushpani Yatha Kalodbhavani Cha।\nPushpanjalim Maya Dattam Grihana Parameshwara॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nMantra-Pushpanjalim Samarpayami॥"
+            },
+            {
+              "name": "Pradakshina",
+              "description": "Symbolic circumambulation.",
+              "mantra_sanskrit": "यानि कानि च पापानि ज्ञाताज्ञातकृतानि च।\nतानि सर्वाणि नश्यन्ति प्रदक्षिणां पदे पदे॥\n\nॐ सिद्धि-बुद्धि-सहिताय श्रीमहागणाधिपतये नमः।\nप्रदक्षिणां समर्पयामि॥",
+              "mantra_transliteration": "Yani Kani Cha Papani Jnatajnatakritani Cha।\nTani Sarvani Nashyanti Pradakshinam Pade Pade॥\n\nOm Siddhi-Buddhi-Sahitaya Shri Mahaganadhipataye Namah।\nPradakshinam Samarpayami॥"
+            },
+            {
+              "name": "Visarjanam",
+              "description": "Conclusion and Visarjana.",
+              "mantra_sanskrit": "आवाहनं न जानामि न जानामि तवार्चनम्।\nपूजां चैव न जानामि क्षमस्व गणेश्वर॥\nअन्यथा शरणं नास्ति त्वमेव शरणं मम।\nतस्मात्कारुण्यभावेन रक्षस्व विघ्नेश्वर॥\nगतं पापं गतं दुःखं गतं दारिद्र्यमेव च।\nआगता सुखसम्पत्तिः पुण्याच्च तव दर्शनात्॥\nमन्त्रहीनं क्रियाहीनं भक्तिहीनं सुरेश्वर।\nयत्पूजितं मया देव परिपूर्णं तदस्तु मे॥\nयदक्षरपदभ्रष्टं मात्राहीनं च यद्भवेत्।\nतत्सर्वं क्षम्यतां देव प्रसीद परमेश्वर॥",
+              "mantra_transliteration": "Avahanam Na Janami Na Janami Tavarchanam।\nPujam Chaiva Na Janami Kshamasva Ganeshwara॥\nAnyatha Sharanam Nasti Tvameva Sharanam Mama।\nTasmatkarunyabhavena Rakshasva Vighneshwara॥\nGatam Papam Gatam Duhkham Gatam Daridryameva Cha।\nAgata Sukhasampattih Punyachcha Tava Darshanat॥\nMantrahinam Kriyahinam Bhaktihinam Sureshwara।\nYatpujitum Maya Deva Paripurnam Tadastu Me॥\nYadaksharapadabhrashtam Matrahinam Cha Yadbhavet।\nTatsarvam Kshamyatam Deva Prasida Parameshwara॥"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

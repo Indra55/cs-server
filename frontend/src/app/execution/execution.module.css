@@ -1,0 +1,495 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.main {
+  flex: 1;
+  padding: 3rem 4rem;
+  max-width: 1400px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.liveTagHeader {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--outline);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.9375rem;
+  color: var(--secondary);
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.statusBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #E8F5E9;
+  border-radius: var(--radius-full);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 0.05em;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #4CAF50;
+  border-radius: 50%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+/* Video Section */
+.videoPlayer {
+  position: relative;
+  background: #000;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 2rem;
+  box-shadow: 0 12px 32px rgba(60, 36, 21, 0.15);
+}
+
+.videoPlaceholder {
+  width: 100%;
+  height: 100%;
+}
+
+.mockVideoImage {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 50%), url('https://images.unsplash.com/photo-1604928141064-207cea6f5722?q=80&w=1400&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
+.arOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.mudraZone {
+  width: 200px;
+  height: 180px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.8);
+  border-radius: 50% 50% 0 0;
+  position: relative;
+}
+
+.mudraLabel {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.4);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: white;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  backdrop-filter: blur(4px);
+}
+
+.videoControls {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  background: rgba(30, 20, 15, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-xl);
+  padding: 0.75rem;
+  gap: 1.5rem;
+}
+
+.controlBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  padding: 0 1rem;
+}
+
+.controlBtn span:first-child {
+  font-size: 1.25rem;
+}
+
+.controlBtn span:last-child {
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.recordBtn {
+  width: 48px;
+  height: 48px;
+  background: rgba(200, 30, 30, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #D32F2F;
+}
+
+.redDot {
+  width: 16px;
+  height: 16px;
+  background: #D32F2F;
+  border-radius: 50%;
+}
+
+/* Detection Log */
+.detectionLogSection {
+  background: #FFFFFF;
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(60, 36, 21, 0.04);
+}
+
+.logHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.logTitle {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.processingLive {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #4CAF50;
+  letter-spacing: 0.05em;
+}
+
+.logWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logItem {
+  display: flex;
+  align-items: center;
+  background: #FAF8F6;
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+}
+
+.logIcon {
+  color: var(--primary);
+  margin-right: 1rem;
+}
+
+.logIcon span {
+  font-size: 20px;
+}
+
+.logContent {
+  flex: 1;
+}
+
+.logContent h4 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.125rem;
+}
+
+.logContent p {
+  font-size: 0.75rem;
+  color: var(--secondary);
+}
+
+.confBadge {
+  background: #F1EBE8;
+  color: var(--primary);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.logIconPending {
+  color: var(--outline);
+  margin-right: 1rem;
+}
+.logContentPending h4 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+.logContentPending p {
+  font-size: 0.75rem;
+  color: var(--outline);
+}
+.awaitingBadge {
+  color: var(--outline);
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+/* Side Column */
+.sideCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.metricsCard {
+  background: var(--primary);
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  color: white;
+}
+
+.sideTitleLight {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.metricRow {
+  margin-bottom: 1.5rem;
+}
+
+.metricHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: rgba(255,255,255,0.7);
+}
+
+.metricVal {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: white;
+}
+
+.progressBar {
+  height: 4px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 2px;
+}
+
+.progressFill {
+  height: 100%;
+  background: #D7CCC8;
+  border-radius: 2px;
+}
+
+.progressFillGreen {
+  height: 100%;
+  background: #4CAF50;
+  border-radius: 2px;
+}
+
+.envAnalysis {
+  padding: 0 1rem;
+}
+
+.sideTitle {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.envGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.envCard {
+  background: #FFFFFF;
+  padding: 1.5rem 1rem;
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(60, 36, 21, 0.04);
+}
+
+.envCard .material-icons-outlined {
+  font-size: 1.5rem;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+.envLabel {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--outline);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.envValue {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  color: var(--primary);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.bars {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  height: 20px;
+}
+.bars span {
+  width: 4px;
+  background: var(--primary);
+  border-radius: 2px;
+}
+.bars span:nth-child(1) { height: 12px; }
+.bars span:nth-child(2) { height: 20px; }
+.bars span:nth-child(3) { height: 16px; }
+
+.line {
+  width: 30px;
+  height: 3px;
+  background: #E8670A;
+  border-radius: 2px;
+}
+
+.protocolCard {
+  background: #FAF5F0;
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.protocolLabels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.protocolTag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--secondary);
+  letter-spacing: 0.05em;
+}
+
+.protocolName {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.protocolCheck {
+  color: var(--primary);
+}
+
+.actionBtn {
+  width: 100%;
+  padding: 18px !important;
+  font-size: 0.8125rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600 !important;
+  border-radius: var(--radius-lg) !important;
+}
+
+.ghostBtn {
+  width: 100%;
+  padding: 18px !important;
+  font-size: 0.8125rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600 !important;
+  background: transparent !important;
+  border: 1px solid var(--outline-variant) !important;
+  color: var(--primary) !important;
+  border-radius: var(--radius-lg) !important;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 1.5rem 1rem;
+  }
+  .header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .title {
+    font-size: 2.5rem;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .envGrid {
+    grid-template-columns: 1fr;
+  }
+  .videoControls {
+    width: 90%;
+    justify-content: space-around;
+    padding: 0.5rem;
+    bottom: 1rem;
+  }
+  .mudraZone {
+    width: 150px;
+    height: 130px;
+  }
+}
